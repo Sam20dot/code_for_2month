@@ -1,0 +1,3 @@
+{
+    "watch":["./src ","app.js","index.js","package.json","package-lock.json"]
+}

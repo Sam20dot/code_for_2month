@@ -1,0 +1,5 @@
+
+
+{
+     "watch":["package.json",".env","package-lock.json","app.js","./model","./router","./service"]
+}
